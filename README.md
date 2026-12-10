@@ -1,28 +1,27 @@
 # Nightingale — Discovery Studio
 
-A responsive, local-only UI/UX prototype. Open `index.html` in a browser, or clone this repository and run `python3 -m http.server 8080`, then open http://localhost:8080. No package installation or API keys are required. All styles, scripts and visual assets are embedded in the self-contained HTML.
+Premium, responsive architecture and interior-design discovery prototype for desktop and iPhone. Built with original HTML, CSS, JavaScript, SVG diagrams and embedded illustrative imagery. No component libraries, 21st.dev, MCP servers, external APIs, package installation or API keys required.
 
-## Explore
+## Preview
 
-Select one of three sample journeys (joint-family home, apartment, occupied renovation). The five chapters cover property passport, surroundings, existing layout, guided capture, household, lifestyle, rooms, kitchen/dining, Vastu/mandir vertical constraints, relationships, design DNA, materials, comfort, budget, priorities, decisions, verification and brief approval. Use desktop side navigation or the mobile Discover menu.
+Open `index.html` directly in a modern browser, or serve it locally:
 
-All data are illustrative and remain in memory until reload. Voice and capture are simulated; text notes are not interpreted by AI. Evidence status is not certified. Language selection demonstrates the control only; a fully translated interface is not implemented.
+```sh
+git clone https://github.com/ceo-ezyourlife/gpt-nightingale.git
+cd gpt-nightingale
+python3 -m http.server 8080
+```
 
-## Design direction
+Visit http://localhost:8080. For Vercel static hosting, select the Other framework preset and serve the repository root; no build command is needed. No live deployment has been performed.
 
-Warm ivory, stone, muted olive, charcoal, restrained serif headings. Desktop has a discovery sidebar and contextual notebook; mobile uses focused pages and bottom navigation. Architectural photographs are cropped from generated design references and are illustrative.
+## Experience
 
-## 21st.dev handoff
+Start a blank consultation, or try the joint-family residence, compact apartment or occupied renovation examples. Four entry methods, five discovery chapters and 26 screen definitions share a session-local architectural notebook. Property type and room selection control relevant discovery screens. Interactive boundary selection reveals context-specific questions. Mandir placement and protected vertical restrictions update the illustrative section; final review includes recorded site boundaries, dining capacity and custom sacred-space notes.
 
-These component references are candidates for future evaluation when porting into React/Tailwind. This prototype uses original HTML/CSS/JS equivalents; actual 21st.dev source components were not imported or verified. No competing third-party UI library is used.
+Desktop uses a workspace with sidebar and notebook; the mobile layout uses a focused workspace and bottom navigation. Light and dark themes use a restrained ivory, charcoal, stone and olive palette.
 
-- Steps: https://21st.dev/@adit-firdaus/components/steps
-- Prompt Input: https://21st.dev/@aadixc0de/components/prompt-input
-- File Upload: https://21st.dev/@clevision/components/file-upload
-- Onboarding: https://21st.dev/@aadixc0de/components/onboarding
+## Scope and limitations
 
-## Scope
+This is a UI/UX-only prototype. All project data are illustrative and live in memory until reload. Voice, document capture, architectural recommendations and approvals are simulated; free text is recorded as a note, not interpreted by AI. Language preference is demonstrated, but interface translations are not implemented. Property geometry, statutory limits and structural details remain unverified. No floor plan generation, real compliance assessment, engineering, authentication, database, payments, exports, production integration or Next.js migration is included.
 
-This is a standalone design exploration, not a Next.js production project. No database, authentication, live AI, speech recognition, architectural calculations, CAD, rendering engine, payment integration or production deployment is included. Keep it isolated from existing Nightingale environments.
-
-The repository was created with public visibility; change visibility in GitHub settings if private review is desired.
+The HTML is intentionally self-contained so stakeholders can review it without any dependencies. The repository is public; switch visibility to private for restricted review. Keep this isolated from existing Nightingale production environments.
